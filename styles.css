@@ -1,0 +1,54 @@
+/* Reset y estilos base */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Arial', Helvetica, sans-serif;
+}
+
+/* Fondo y cuerpo */
+body {
+  background-color: #2f1b41; /* color suave para el fondo */
+  padding: 20px;
+}
+
+/*Titulo header*/
+h1 {
+    text-align: center;
+    margin-top: 25;
+    margin-bottom: 30px;
+    color: #ffff;
+    font-size: 80px;
+}
+
+/*Subtitulo Chat*/
+h2 {
+    padding: 30px;
+    color: #fffdfdf7;
+    font-size: 40px;
+}
+
+/*Contenido del main*/
+main {
+    display: flex;
+    justify-content: center;
+    padding: 40px;
+    text-align: center;
+    
+}
+
+.chat-container {
+    display: flex;
+    justify-content: center;
+    width: 1200px;
+    height: 600px;
+    border: 10px solid #590ba293;
+    border-radius: 12px;
+    background-color: #d1b2eeb3;
+    
+}
+
+
+
+
+
